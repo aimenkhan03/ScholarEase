@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Applications - ScholarEase</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">ScholarEase</div>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="eligibility.html">Eligibility</a>
+        <a href="schemes.html">Scholarships</a>
+        <a href="apply.html">Apply</a>
+        <a href="applications.html">My Applications</a>
+        <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+</header>
+
+<main class="container">
+    <div class="section-title">
+        <h2>My Applications</h2>
+        <p>Track the status of your scholarship applications.</p>
+    </div>
+
+    <p id="message" role="status" style="margin-bottom:20px;"></p>
+
+    <div style="overflow-x:auto;">
+        <table>
+            <thead>
+                <tr>
+                    <th>Scholarship Name</th>
+                    <th>Status</th>
+                    <th>Applied Date</th>
+                </tr>
+            </thead>
+            <tbody id="applicationList">
+                <tr>
+                    <td colspan="3">Loading applications...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p style="margin-top:25px;">
+        <a href="apply.html" class="btn">Apply for Another Scholarship</a>
+    </p>
+</main>
+
+<footer>
+    <p>© 2026 ScholarEase. All rights reserved.</p>
+</footer>
+
+<script type="module" src="js/applications.js"></script>
+</body>
+</html>

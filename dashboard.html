@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - ScholarEase</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">ScholarEase</div>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="eligibility.html">Eligibility</a>
+        <a href="schemes.html">Scholarships</a>
+        <a href="apply.html">Apply</a>
+        <a href="applications.html">My Applications</a>
+        <a href="profile.html">My Profile</a>
+        <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <div class="section-title">
+        <h2 id="welcome">Welcome to ScholarEase!</h2>
+        <p>Your scholarship journey starts here.</p>
+    </div>
+
+    <p id="message" role="status" style="margin-bottom:20px;"></p>
+
+    <div class="card-grid">
+
+        <div class="card">
+            <h3>Total Applications</h3>
+            <h2 id="totalApplications">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Approved Applications</h3>
+            <h2 id="approvedApplications">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Pending Applications</h3>
+            <h2 id="pendingApplications">0</h2>
+        </div>
+
+    </div>
+
+    <section style="margin-top:40px;">
+        <div class="section-title">
+            <h2>Quick Access</h2>
+        </div>
+
+        <div class="card-grid">
+
+            <div class="card">
+                <h3>Check Eligibility</h3>
+                <p>Find out whether you meet the demonstration income criteria.</p>
+                <a href="eligibility.html" class="btn">Check Now</a>
+            </div>
+
+            <div class="card">
+                <h3>Explore Scholarships</h3>
+                <p>Discover available scholarship opportunities.</p>
+                <a href="schemes.html" class="btn">Explore</a>
+            </div>
+
+            <div class="card">
+                <h3>Apply for Scholarships</h3>
+                <p>Submit an application for a listed scholarship.</p>
+                <a href="apply.html" class="btn">Apply Now</a>
+            </div>
+
+            <div class="card">
+                <h3>Track Applications</h3>
+                <p>View the latest status of your applications.</p>
+                <a href="applications.html" class="btn">Track Now</a>
+            </div>
+
+            <div class="card">
+                <h3>My Profile</h3>
+                <p>View your registered student account details.</p>
+                <a href="profile.html" class="btn">View Profile</a>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 ScholarEase. All rights reserved.</p>
+</footer>
+
+<script type="module" src="js/dashboard.js"></script>
+
+</body>
+</html>

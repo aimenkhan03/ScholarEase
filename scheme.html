@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scholarships - ScholarEase</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">ScholarEase</div>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="eligibility.html">Eligibility</a>
+        <a href="schemes.html">Scholarships</a>
+        <a href="apply.html">Apply</a>
+        <a href="applications.html">My Applications</a>
+        <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+</header>
+
+<main class="container">
+    <div class="section-title">
+        <h2>Explore Scholarships</h2>
+        <p>Find scholarship opportunities that match your education.</p>
+    </div>
+
+    <div class="card">
+        <div class="form-group">
+            <label for="search">Search scholarships</label>
+            <input type="search" id="search"
+                placeholder="Search by scholarship name or description">
+        </div>
+
+        <div class="form-group">
+            <label for="educationFilter">Education level</label>
+            <select id="educationFilter">
+                <option value="all">All Education Levels</option>
+                <option value="School">School</option>
+                <option value="PUC">PUC</option>
+                <option value="UG">Undergraduate (UG)</option>
+                <option value="PG">Postgraduate (PG)</option>
+            </select>
+        </div>
+    </div>
+
+    <p id="message" role="status" style="margin:20px 0;"></p>
+
+    <div class="card-grid" id="schemeList"></div>
+
+    <p style="margin-top:25px;">
+        <strong>Disclaimer:</strong> Scholarship details are for
+        demonstration purposes. Eligibility, income limits and deadlines
+        may change. Always verify the latest details on official websites.
+    </p>
+</main>
+
+<footer>
+    <p>© 2026 ScholarEase. All rights reserved.</p>
+</footer>
+
+<script type="module" src="js/schemes.js"></script>
+</body>
+</html>

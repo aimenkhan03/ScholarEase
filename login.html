@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - ScholarEase</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">ScholarEase</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="schemes.html">Scholarships</a>
+        <a href="register.html">Register</a>
+    </nav>
+</header>
+
+<main class="form-container">
+    <h2>Student Login</h2>
+
+    <form id="loginForm">
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" required>
+        </div>
+
+        <button type="submit" class="btn">Login</button>
+        <p id="message" role="status" aria-live="polite"></p>
+    </form>
+
+    <p style="text-align:center; margin-top:18px;">
+        Don't have an account?
+        <a href="register.html">Register here</a>
+    </p>
+</main>
+
+<footer>
+    <p>© 2026 ScholarEase. All Rights Reserved.</p>
+</footer>
+
+<script type="module" src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScholarEase - Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">ScholarEase Admin</div>
+    <nav>
+        <a href="admin-dashboard.html">Dashboard</a>
+        <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+</header>
+
+<main class="container">
+    <div class="section-title">
+        <h2>Administrator Dashboard</h2>
+        <p>Manage students and scholarship applications.</p>
+    </div>
+
+    <p id="message"></p>
+
+    <div class="card-grid">
+        <div class="card">
+            <h3>Total Students</h3>
+            <h2 id="totalStudents">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Total Applications</h3>
+            <h2 id="totalApplications">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Pending</h3>
+            <h2 id="pendingApplications">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Approved</h3>
+            <h2 id="approvedApplications">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Rejected</h3>
+            <h2 id="rejectedApplications">0</h2>
+        </div>
+    </div>
+
+    <section class="container">
+        <h2>Student Records</h2>
+        <div style="overflow-x:auto; margin-top:18px;">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Registered On</th>
+                    </tr>
+                </thead>
+                <tbody id="studentsTable">
+                    <tr>
+                        <td colspan="3">Loading students...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2>Scholarship Applications</h2>
+        <div style="overflow-x:auto; margin-top:18px;">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Student</th>
+                        <th>Scholarship</th>
+                        <th>Applied On</th>
+                        <th>Status</th>
+                        <th>Update</th>
+                    </tr>
+                </thead>
+                <tbody id="applicationsTable">
+                    <tr>
+                        <td colspan="5">Loading applications...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 ScholarEase. All rights reserved.</p>
+</footer>
+
+<script type="module" src="js/admin-dashboard.js"></script>
+
+</body>
+</html>
